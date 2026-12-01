@@ -14,3 +14,20 @@ build/
 node_modules/
 frontend/dist/
 .DS_Store
+
+# AI agent / assistant files (local only, never committed)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.mcp.json
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.codex/
+.continue/
+.github/copilot-instructions.md
+graphify-out/
